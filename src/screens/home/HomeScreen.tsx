@@ -1,16 +1,20 @@
-import { View, Text } from 'react-native';
-import AppButton from '../../components/common/AppButton';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { logout } from '../../store/slices/auth.slice';
+import { View } from 'react-native';
+import { Text } from 'react-native-paper';
+import BaseScreen from '../../components/layout/BaseScreen';
 
 export default function HomeScreen() {
-  const dispatch = useAppDispatch();
-  const user = useAppSelector(state => state.auth.user);
-
   return (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-      <Text>Welcome {user?.name}</Text>
-      <AppButton onPress={() => dispatch(logout())}>Logout</AppButton>
-    </View>
+    <BaseScreen
+      backgroundLottie={require('../../assets/lottie/test1.json')}
+      lottieHeightPercent={15}
+    >
+      <Text variant="headlineMedium" style={{ color: '#fff' }}>
+        Welcome Home 👋
+      </Text>
+
+      <Text style={{ color: '#fff', marginTop: 8 }}>
+        This screen uses SafeArea + absolute image
+      </Text>
+    </BaseScreen>
   );
 }
