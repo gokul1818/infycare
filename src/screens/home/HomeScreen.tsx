@@ -5,8 +5,8 @@ import BaseScreen from '../../components/layout/BaseScreen';
 export default function HomeScreen() {
   return (
     <BaseScreen
-      backgroundLottie={require('../../assets/lottie/test1.json')}
-      lottieHeightPercent={15}
+      backgroundLottie={require('../../assets/lottie/test.json')}
+      lottieHeightPercent={40}
     >
       <Text variant="headlineMedium" style={{ color: '#fff' }}>
         Welcome Home 👋
